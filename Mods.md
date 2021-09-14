@@ -152,6 +152,7 @@ Name | Version | Type
 [Player Transport Ducts](https://www.curseforge.com/minecraft/mc-mods/player-transport-ducts) | 1.0.2 | Transportation
 [Warp Pipes](https://www.curseforge.com/minecraft/mc-mods/warp-pipes) | 1.0.0 | Transportation
 [Waystones](https://www.curseforge.com/minecraft/mc-mods/fabric-waystones) | 2.0.4 | Transportation
+[QuartzElevators](https://www.curseforge.com/minecraft/mc-mods/quartz-elevator) | 1.6.1 | Transportation
 
 ## UI Mods
 Name | Version | Type
